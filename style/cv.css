@@ -1,0 +1,259 @@
+
+/* =====================================
+   CV DOWNLOAD PAGE
+===================================== */
+
+.cv-page {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--white);
+}
+
+/* Header */
+
+/* Main Section */
+
+.cv-main {
+  min-height: calc(100vh - 167px);
+}
+
+.cv-section {
+  padding: 110px 10vw 130px;
+}
+
+.cv-heading {
+  max-width: 650px;
+  margin: 75px 0 55px;
+}
+
+.cv-heading .eyebrow {
+  justify-content: flex-start;
+}
+
+.cv-heading h1 {
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 500;
+  letter-spacing: -.07em;
+  line-height: 1.05;
+  margin: 25px 0;
+}
+
+.cv-heading h1 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: #aeb8c7;
+}
+
+.cv-description {
+  max-width: 440px;
+  color: #9299a4;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* CV Grid */
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* CV Card */
+
+.cv-card {
+  min-width: 0;
+  padding: 12px;
+  background: linear-gradient(145deg, #11151b, #090b0f);
+  border: 1px solid rgba(255,255,255,.10);
+  transition:
+    transform .35s ease,
+    border-color .35s ease;
+}
+
+.cv-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(255,255,255,.3);
+}
+
+/* Preview Image */
+
+.cv-card-visual {
+  height: 360px;
+  position: relative;
+  overflow: hidden;
+  background: #171b22;
+  border: 1px solid rgba(255,255,255,.07);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cv-card-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 25px;
+  filter: grayscale(1) brightness(.82);
+  transition:
+    transform .7s cubic-bezier(.2,.7,.2,1),
+    filter .5s ease;
+}
+
+.cv-card:hover .cv-card-visual img {
+  transform: scale(1.04);
+  filter: grayscale(0) brightness(1);
+}
+
+.cv-visual-label,
+.cv-visual-number {
+  position: absolute;
+  color: #c0c7d1;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .12em;
+}
+
+.cv-visual-label {
+  bottom: 15px;
+  left: 16px;
+}
+
+.cv-visual-number {
+  top: 15px;
+  right: 16px;
+}
+
+/* Card Information */
+
+.cv-card-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 23px 8px 20px;
+}
+
+.cv-card-type {
+  color: #8b95a2;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .12em;
+}
+
+.cv-card-info h2 {
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -.05em;
+  margin: 10px 0;
+}
+
+.cv-card-info p {
+  max-width: 400px;
+  color: #9299a4;
+  font-size: 11px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Download Button */
+
+.cv-download {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 12px;
+  margin: 0 8px 8px;
+  border: 1px solid rgba(255,255,255,.17);
+  color: #e5e8ed;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .05em;
+  transition:
+    background .3s ease,
+    color .3s ease,
+    border-color .3s ease;
+}
+
+.cv-download:hover {
+  background: #e5e8ed;
+  color: #090b0f;
+  border-color: #e5e8ed;
+}
+
+.cv-download-icon {
+  font-size: 17px;
+  transition: transform .3s ease;
+}
+
+.cv-download:hover .cv-download-icon {
+  transform: translateY(3px);
+}
+
+/* Footer */
+
+.cv-footer {
+  min-height: 85px;
+  padding: 0 5.5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  color: #7f8792;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .12em;
+}
+
+.cv-footer .brand {
+  font-family: var(--sans);
+  font-size: 24px;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .cv-section {
+    padding: 90px 7vw;
+  }
+
+  .cv-card-visual {
+    height: 300px;
+  }
+
+  .cv-grid {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cv-header {
+    height: 70px;
+    padding: 0 6vw;
+  }
+
+  .cv-section {
+    padding: 75px 6vw 90px;
+  }
+
+  .cv-heading {
+    margin: 55px 0 40px;
+  }
+
+  .cv-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .cv-card-visual {
+    height: 340px;
+  }
+
+  .cv-heading h1 {
+    font-size: 46px;
+  }
+
+  .cv-footer {
+    padding: 0 6vw;
+  }
+}

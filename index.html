@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050608" />
+  <meta name="description" content="Marchelino — AI & Digital Experience Developer portfolio." />
+  <title>Marchel | Space Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/png" href="assets/logo_icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css" />
+  <link rel="stylesheet" href="style/style_icon.css" />
+</head>
+<body>
+  <div class="noise">
+    
+  </div>
+
+    <!-- Navbar -->
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Home">M<span>.</span></a>
+      
+      <!-- Translate -->
+      <div aria-label="Language selector" class="language-switch" role="group">
+        <button aria-pressed="true" class="language-option" data-lang="en" type="button">EN</button>
+        <button aria-pressed="false" class="language-option" data-lang="zh-TW" type="button">中文</button>
+      </div>
+
+      
+      <!-- Download CV -->
+      <a class="cv-button" href="cv.html" download>
+        <span data-i18n="download_cv">Download CV</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-navigation">
+        <i></i><i></i>
+        
+      </button>
+      
+    </header>
+
+    <nav id="site-navigation" class="nav-overlay" aria-label="Main navigation" aria-hidden="true" inert>
+      <div class="nav-content">
+        <span class="nav-label" data-i18n="navigation">NAVIGATION</span>
+        <a href="#about"><span>01</span> <span data-i18n="nav_about">About</span></a>
+        <a href="#expertise"><span>02</span> <span data-i18n="nav_expertise">Expertise</span></a>
+        <a href="#work"><span>03</span> <span data-i18n="nav_work">Project</span></a>
+        <a href="#contact"><span>04</span> <span data-i18n="nav_contact">Contact</span></a>
+        <div class="nav-footer">
+          <span data-i18n="lets_connect">LET'S CONNECT</span>
+          <span data-i18n="design_ai_development">DESIGN · AI · DEVELOPMENT</span>
+        </div>
+        <div class="nav-socials" aria-label="Social media links">
+          <a href="https://www.linkedin.com/in/marchelino-bojoh/" class="nav-social-link" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.4 9.5H7v11H3.4v-11Zm5.8 0h3.5V11h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5v5.9h-3.7v-5.2c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9v5.3H9.2v-11Z"/></svg>
+          </a>
+          <a href="https://github.com/marchelinoboyoh" class="nav-social-link" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.7 1.3 3.3 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          </a>
+          <a href="https://line.me/ti/p/dTvNjX-nEh" class="nav-social-link" aria-label="LINE" title="LINE">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c-5.5 0-10 3.6-10 8.1 0 4 3.5 7.4 8.2 8 .3.1.7.2.8.5.1.2 0 .6 0 .9l-.1.8c0 .2-.2 1 .9.5 1.1-.5 5.8-3.4 7.9-5.8 1.5-1.6 2.3-3.2 2.3-4.9 0-4.5-4.5-8.1-10-8.1ZM7.2 12.7V7.9h1v3.9h2v.9H7.2Zm4.1 0h-1V7.9h1v4.8Zm5.1 0h-.9l-2.2-3.2v3.2h-1V7.9h.9l2.2 3.2V7.9h1v4.8Z"/></svg>
+          </a>
+          <a href="mailto:marchelinobojoh@gmail.com" class="nav-social-link" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1Zm9 7.1 8-5.2H4l8 5.2Zm-8 4.9h16V8.6l-7.5 4.9a1 1 0 0 1-1.1 0L4 8.6v8.9Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <!-- End Navbar -->
+
+
+  <main>
+    <!-- Material Section -->
+    <section class="hero" id="home">
+      <div class="stars stars-back" data-speed="0.12"></div>
+      <div class="stars stars-front" data-speed="0.24"></div>
+      <div class="planet-glow" data-speed="0.16"></div>
+
+      <div class="meteor-field" aria-hidden="true">
+        <span class="meteor meteor-one"></span>
+        <span class="meteor meteor-two"></span>
+        <span class="meteor meteor-three"></span>
+        <span class="meteor meteor-four"></span>
+        <span class="meteor meteor-five"></span>
+        <span class="meteor meteor-six"></span>
+      </div>
+
+      <div class="moon-wrap" data-speed="0.42">
+        <img class="moon" src="assets/moon-centered.png" alt="Detailed full moon" />
+      </div>
+    <!-- Material Section -->
+
+
+
+      <!-- Hero Section -->
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="hero_eyebrow">DESIGN | TECHNOLOGY | INTELLIGENCE</span></p>
+        <h1 data-i18n="hero_name">
+          <span class="firstname">Marchelino</span><br>
+          <span class="lastname">Bojoh</span>
+        </h1>
+        <div class="role-line"><span class="role-prefix" data-i18n="role_prefix">I'M AN</span><span class="typed" aria-live="polite"></span><span class="cursor">|</span></div>
+        <!-- <p class="hero-description">I design meaningful digital experiences and build intelligent solutions that connect people with technology.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#work">Explore my work <span>↗</span></a>
+          <a class="text-link" href="#about">More about me <span>↓</span></a>
+        </div> -->
+      </div>
+      <div class="hero-meta meta-left">
+        <span data-i18n="based_taiwan">BASED IN TAIWAN</span><span data-i18n="open_to_work">OPEN TO WORK</span>
+      </div>
+      <div class="hero-meta meta-right">
+        <span data-i18n="scroll_explore">SCROLL TO EXPLORE</span><span class="scroll-line"></span>
+      </div>
+      <div class="hero-coordinate">24°58'20.0"N&nbsp; 121°15'49.3"E</div>
+    </section>
+    <!-- End Hero Section -->
+
+
+    <!-- About Me Section -->
+    <section class="intro section-pad" id="about">
+      <div class="section-kicker"><span data-i18n="about_kicker">01 / ABOUT</span><span data-i18n="who_i_am">WHO I AM</span></div>
+      <div class="intro-grid">
+        <h2 data-i18n-html="about_heading">Bridging the gap between <em>human experience</em> and intelligent technology.</h2>
+        <div class="intro-copy"><p data-i18n="about_paragraph_1">I'm a multidisciplinary developer with an interest in UI/UX design, AI engineering, and web development. 
+          I enjoy turning complex ideas into intuitive interfaces and useful digital products.</p>
+          <p data-i18n="about_paragraph_2">My work brings together thoughtful design, practical engineering, and experimentation with emerging AI technologies.</p>
+          <a class="underlined-link" href="#contact"><span data-i18n="create_meaningful">Let's create something meaningful</span> <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+    <!-- End About Me Section -->
+
+
+    <!-- My Skill Section -->
+    <section class="expertise section-pad" id="expertise">
+      <div class="section-kicker"><span data-i18n="expertise_kicker">02 / EXPERTISE</span><span data-i18n="what_i_bring">WHAT I BRING TO THE TABLE</span></div>
+      <div class="expertise-grid">
+        <article class="expertise-card"><div class="card-index">01</div><div class="skill-icon"><div class="fluent--design-ideas-16-filled"></div></div>
+          <h3 data-i18n-html="skill_uiux">UI/UX<br>Design</h3>
+          <p data-i18n="skill_uiux_desc">Designing intuitive and meaningful digital experiences by combining user research, creative thinking, and thoughtful visual design.</p>
+            <div class="tags"><span>Wireframing</span><span>Prototyping</span><span>Figma</span><span>Canva</span>
+            </div></article>
+        <article class="expertise-card"><div class="card-index">02</div><div class="skill-icon"><div class="bi--robot"></div></div>
+          <h3 data-i18n-html="skill_ai">AI<br>Engineering</h3>
+          <p data-i18n="skill_ai_desc">Building intelligent solutions that transform complex information into meaningful insights through AI, machine learning, and innovative technologies.</p>
+          <div class="tags"><span>LLMs</span><span>RAG</span><span>AI Agents</span><span>VLMs</span><span>LangChain</span><span>Open AI</span><span>Qwen</span>
+          </div></article>
+        <article class="expertise-card"><div class="card-index">03</div><div class="skill-icon"><div class="streamline-freehand"></div></div>
+          <h3 data-i18n-html="skill_web">Web<br>Development</h3>
+          <p data-i18n="skill_web_desc">Developing responsive and interactive web experiences that bring creative ideas to life through clean code and modern technologies.</p>
+          <div class="tags"><span>HTML / CSS</span><span>JavaScript</span><span>Python</span><span>Visual Studio Code</span>
+          </div></article>
+      </div>
+    </section>
+    <!-- End My Skill Section -->
+
+
+    <!-- Project Section -->
+    <section class="work section-pad" id="work">
+      <div class="section-kicker">
+        <span data-i18n="project_kicker">03 / PROJECT</span><span data-i18n="things_made">A FEW THINGS I HAVE MADE</span>
+      </div>
+      <div class="work-heading"><h2 data-i18n-html="selected_projects">Selected <em>projects.</em></h2>
+        <p data-i18n="projects_description">A collection of design explorations and AI experiments.</p>
+      </div>
+      <div class="project-list">
+
+        <!-- University AI Assistant -->
+        <a class="project" href="project-1.html">
+          <div class="project-visual project-image">
+            <img src="./assets/card-1.png" alt="Digital globe and connected data network" loading="lazy">
+            <span class="visual-label">AI / CHATBOT</span><span class="visual-code">01</span>
+          </div>
+          <div class="project-info">
+            <div><span class="project-type">MULTIMODAL RAG</span>
+              <h3 data-i18n="project_university_title">University AI Assistant</h3><p data-i18n="project_university_desc">A knowledge-based assistant for university information and question answering.</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </a>
+
+
+        <!-- Niagahoster Website -->
+        <a class="project" href="project-2.html">
+          <div class="project-visual project-image">
+            <img src="./assets/card-2.png" alt="Laptop showing a web development workspace" loading="lazy">
+            <span class="visual-label">WEB DESIGN </span><span class="visual-code">02</span>
+          </div>
+          <div class="project-info">
+            <div><span class="project-type">REDESIGN UI</span>
+              <h3 data-i18n="project_hosting_title">Hosting & Domain Platform - Niagahoster</h3><p data-i18n="project_hosting_desc">Designing a clear and intuitive interface for managing hosting, domains, and essential settings.</p>
+            </div>
+            <span class="project-arrow">↗</span></div>
+        </a>
+
+
+        <!-- Food Delivery APP UI -->
+        <a class="project" href="project-3.html">
+          <div class="project-visual project-image">
+            <img src="./assets/card-3.png" alt="Fresh food bowl representing a food delivery app" loading="lazy">
+            <span class="visual-label">MOBILE DESIGN</span><span class="visual-code">03</span>
+          </div>
+          <div class="project-info"><div><span class="project-type">MOBILE APP</span>
+            <h3 data-i18n="project_food_title">Food Delivery App</h3><p data-i18n="project_food_desc">Designing a seamless mobile ordering experience focused on easy discovery and effortless checkout.</p>
+          </div>
+          <span class="project-arrow">↗</span></div>
+        </a>
+
+
+        <!-- Cracker Website -->
+        <a class="project" href="project-4.html">
+          <div class="project-visual project-image">
+            <img src="./assets/card-4.png" alt="" loading="lazy">
+            <span class="visual-label">WEB DESIGN</span><span class="visual-code">04</span>
+          </div>
+          <div class="project-info"><div><span class="project-type">WEBSITE</span>
+            <h3 data-i18n="project_cracker_title">UI Design - Cracker Web</h3><p data-i18n="project_cracker_desc">Designing a modern website showcase experience to highlight the brand, showcase products, and attract potential customers.</p>
+          </div>
+          <span class="project-arrow">↗</span></div>
+        </a>
+
+        <!-- VLM -->
+        <!-- <a class="project" href="#contact">
+          <div class="project-visual project-image visual-vlm">
+            <img src="./assets/card-5.png" alt="Camera lens representing computer vision and image understanding" loading="lazy">
+            <span class="visual-label">COMPUTER VISION</span><span class="visual-code">04</span>
+          </div>
+          <div class="project-info"><div><span class="project-type">AI ENGINEERING · VLM</span><h3>Image & Video Understanding</h3><p>Experimenting with vision-language models for image captioning and video understanding.</p></div><span class="project-arrow">↗</span></div>
+        </a> -->
+      </div>
+    </section>
+    <!-- End Project Section -->
+
+
+    <!-- Contact Section-->
+    <section class="contact section-pad" id="contact">
+      <div class="section-kicker"><span data-i18n="contact_kicker">04 / CONTACT</span><span data-i18n="turn_ideas">LET'S TURN IDEAS INTO REALITY</span></div>
+      <div class="contact-inner">
+        <p class="eyebrow" data-i18n="lets_connect">LET'S CONNECT</p>
+        <h2 data-i18n-html="contact_heading">Have an idea?<br><em>Let's Work Together</em></h2>
+        <a class="contact-email" href="mailto:marchelinobojoh@gmail.com">marchelinobojoh@gmail.com<span>↗</span></a>
+        <div class="socials"><a href="https://www.linkedin.com/in/marchelino-bojoh/">LinkedIn ↗</a><a href="https://github.com/marchelinoboyoh">GitHub ↗</a><a href="https://line.me/ti/p/dTvNjX-nEh">Line ↗</a>
+        </div>
+      </div>
+      
+      <!-- Rocket -->
+      <div class="launch-zone">
+        <!-- <div class="launch-clouds" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div> -->
+        <button class="rocket-launch" type="button" aria-label="Launch rocket and return to homepage" title="Launch to home">
+          <span class="rocket-smoke smoke-left" aria-hidden="true"></span>
+          <span class="rocket-smoke smoke-right" aria-hidden="true"></span>
+          <span class="rocket-flame" aria-hidden="true"></span>
+          <span class="rocket-emoji" aria-hidden="true">🚀</span>
+         
+        </button>
+         <span class="launch-hint"><span data-i18n="launch_home">CLICK TO LAUNCH HOME</span> <span>↑</span></span>
+      </div>
+
+
+
+    </section>
+    <!--End Contact Section-->
+  </main>
+
+  <footer><a class="brand" href="#home">M<span>.</span></a><span>© 2026 | Created by MARCHELINO BOJOH</span>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="js/language.js"></script>
+</body>
+</html>
