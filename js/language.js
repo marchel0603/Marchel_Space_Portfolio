@@ -13,7 +13,7 @@ const translations = {
         first: "Marchelino",
         last: "Bojoh"
         },
-    role_prefix: "I'M AN",
+    role_prefix: "I'M A",
     based_taiwan: "BASED IN TAIWAN",
     open_to_work: "OPEN TO WORK",
     scroll_explore: "SCROLL TO EXPLORE",
